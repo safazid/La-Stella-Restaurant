@@ -28,3 +28,21 @@ Open `project.html` in a web browser.
 Academic Team Project – Web Development
 
 This project was developed for educational purposes.
+
+
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Interactive Menu
+![Interactive Menu](screenshots/menu.png)
+
+### Restaurant Gallery
+![Restaurant Gallery](screenshots/gallery.png)
+
+
+## Live Demo
+
+[Visit La Stella Restaurant Website](https://safazid.github.io/La-Stella-Restaurant/)
+
